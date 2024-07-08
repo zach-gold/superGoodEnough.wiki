@@ -86,63 +86,63 @@
    - So that I can keep my profile up to date.
 
 ### Delete User Profile
-    - As a logged in user, I want to delete my profile.
-    - When I'm on the `/profile` page:
-      - I can click "Delete" to permanently remove my account and all associated data.
-    - So that I can remove my account if I no longer wish to use the site.
+   - As a logged in user, I want to delete my profile.
+   - When I'm on the `/profile` page:
+     - I can click "Delete" to permanently remove my account and all associated data.
+   - So that I can remove my account if I no longer wish to use the site.
 
 ## Climbing Areas (CRUD)
 
 ### Create Climbing Area
-    - As a logged in user, I want to add a new climbing area with a hierarchical structure (e.g., Country > Region > Crag > Sector).
-    - When I'm on the `/new-area` page:
-      - I can fill out and submit a form with details about the climbing area.
-    - So that I can share new climbing areas with the community.
+   - As a logged in user, I want to add a new climbing area with a hierarchical structure (e.g., Country > Region > Crag > Sector).
+   - When I'm on the `/new-area` page:
+     - I can fill out and submit a form with details about the climbing area.
+   - So that I can share new climbing areas with the community.
 
 ### View Climbing Areas
-    - As a logged in or logged out user, I want to view a list of climbing areas in a hierarchical structure.
-    - When I'm on the `/areas` page:
-      - I can see a list of all climbing areas, organized hierarchically.
-    - So that I can find areas to climb.
-    - As a logged in or logged out user, I want to view detailed information about a specific climbing area.
-    - When I'm on the `/areas/:id` page:
-      - I can see the area's name, location, and other details.
-    - So that I can learn more about the climbing area.
+   - As a logged in or logged out user, I want to view a list of climbing areas in a hierarchical structure.
+   - When I'm on the `/areas` page:
+     - I can see a list of all climbing areas, organized hierarchically.
+   - So that I can find areas to climb.
+   - As a logged in or logged out user, I want to view detailed information about a specific climbing area.
+   - When I'm on the `/areas/:id` page:
+     - I can see the area's name, location, and other details.
+   - So that I can learn more about the climbing area.
 
 ### Update Climbing Area
-    - As a logged in user, I want to edit the details of a climbing area I have added.
-    - When I'm on the `/manage-areas` pages:
-      - I can click "Edit" to make changes to the area's information.
-    - So that I can correct or update the information.
+   - As a logged in user, I want to edit the details of a climbing area I have added.
+   - When I'm on the `/manage-areas` pages:
+     - I can click "Edit" to make changes to the area's information.
+   - So that I can correct or update the information.
 
 ### Delete Climbing Area
-    - As a logged in user, I want to delete a climbing area I have added.
-    - When I'm on the `/manage-area` page:
-      - I can click "Delete" to permanently remove the climbing area.
-    - So that I can remove incorrect or obsolete information.
+   - As a logged in user, I want to delete a climbing area I have added.
+   - When I'm on the `/manage-area` page:
+     - I can click "Delete" to permanently remove the climbing area.
+   - So that I can remove incorrect or obsolete information.
 
 ## Social Features
 
 ### Follow User
-    - As a logged in user, I want to follow other climbers.
-    - When I'm on the `/users/:id` page:
-      - I can click "Follow" to start following another climber.
-    - So that I can stay updated on their activities and progress.
+   - As a logged in user, I want to follow other climbers.
+   - When I'm on the `/users/:id` page:
+     - I can click "Follow" to start following another climber.
+   - So that I can stay updated on their activities and progress.
 
 ### Comment on Route
-    - As a logged in user, I want to comment on climbing routes.
-    - When I'm on the `/routes/:id` page:
-      - I can write and submit comments about the route.
-    - So that I can share my experiences and tips with others.
+   - As a logged in user, I want to comment on climbing routes.
+   - When I'm on the `/routes/:id` page:
+     - I can write and submit comments about the route.
+   - So that I can share my experiences and tips with others.
 
 ### Comment on Ascent
-    - As a logged in user, I want to comment on logged ascents.
-    - When I'm on the `/ascents/:id` or `/routes/:id` pages:
-      - I can write and submit comments about the ascent.
-    - So that I can engage with other climbers about their achievements.
+   - As a logged in user, I want to comment on logged ascents.
+   - When I'm on the `/ascents/:id` or `/routes/:id` pages:
+     - I can write and submit comments about the ascent.
+   - So that I can engage with other climbers about their achievements.
 
 ### Activity Feed
-    - As a logged in user, I want to see an activity feed showing recent activities from users I follow.
-    - When I'm on the `/feed` page:
-      - I can see a list of recent activities from the climbers I follow.
-    - So that I can stay updated on their climbing activities.
+   - As a logged in user, I want to see an activity feed showing recent activities from users I follow.
+   - When I'm on the `/feed` page:
+     - I can see a list of recent activities from the climbers I follow.
+   - So that I can stay updated on their climbing activities.
