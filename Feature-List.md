@@ -3,7 +3,7 @@
 ## Route Management (CRUD):
 
 - **Create**: Allow users to add new climbing routes with details like name, grade, location, and description.
-- **Read**: Display routes in a searchable and filterable list, with detailed pages for each route.
+- **Read**: Display routes, with detailed pages for each route.
 - **Update**: Enable users to edit route information.
 - **Delete**: Allow users to remove routes they have added.
 
