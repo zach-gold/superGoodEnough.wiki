@@ -13,7 +13,7 @@
 2. **View Routes**
    - As a logged in or logged out user, I want to be able to view a list of climbing routes.
    - When I'm on the `/routes` page:
-     - I can see a searchable and filterable list of all routes.
+     - I can see a list of all routes.
    - So that I can find routes to climb.
    - As a logged in or logged out user, I want to view detailed information about a specific climbing route.
    - When I'm on the `/routes/:id` page:
@@ -23,14 +23,14 @@
 ### Update Route
 3. **Update Route**
    - As a logged in user, I want to be able to edit the details of a climbing route I have added.
-   - When I'm on the `/routes`, `/routes/:id`, or `/users/:id/routes` pages:
+   - When I'm on the `/manage-routes` page:
      - I can click "Edit" to make changes to the route information.
    - So that I can correct or update the information.
 
 ### Delete Route
 4. **Delete Route**
    - As a logged in user, I want to be able to delete a climbing route I have added.
-   - When I'm on the `/routes`, `/routes/:id`, or `/users/:id/routes` pages:
+   - When I'm on the `/manage-routes pages:
      - I can click "Delete" to permanently remove the route.
    - So that I can remove incorrect or obsolete information.
 
@@ -57,14 +57,14 @@
 ### Update Ascent Log
 7. **Update Ascent Log**
    - As a logged in user, I want to be able to edit the details of an ascent log.
-   - When I'm on the `/ascents`, `/ascents/:id`, or `/users/:id/ascents` pages:
+   - When I'm on the `/manage-ascents` page:
      - I can click "Edit" to make changes to the ascent information.
    - So that I can correct or update my climbing records.
 
 ### Delete Ascent Log
 8. **Delete Ascent Log**
    - As a logged in user, I want to delete an ascent log.
-   - When I'm on the `/ascents`, `/ascents/:id`, or `/users/:id/ascents` pages:
+   - When I'm on the `/manage-ascents` page:
      - I can click "Delete" to permanently remove the ascent log.
    - So that I can remove incorrect or unwanted records.
 
@@ -116,14 +116,14 @@
 ### Update Climbing Area
 14. **Update Climbing Area**
     - As a logged in user, I want to edit the details of a climbing area I have added.
-    - When I'm on the `/areas`, `/areas/:id`, or `/users/:id/areas` pages:
+    - When I'm on the `/manage-areas` page:
       - I can click "Edit" to make changes to the area's information.
     - So that I can correct or update the information.
 
 ### Delete Climbing Area
 15. **Delete Climbing Area**
     - As a logged in user, I want to delete a climbing area I have added.
-    - When I'm on the `/areas`, `/areas/:id`, or `/users/:id/areas` pages:
+    - When I'm on the `/manage-areas` page:
       - I can click "Delete" to permanently remove the climbing area.
     - So that I can remove incorrect or obsolete information.
 
