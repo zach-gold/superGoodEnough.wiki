@@ -1,5 +1,7 @@
 
-![cragClone (1)](https://github.com/zach-gold/superGoodEnough/assets/149079213/a31fd7b5-a2eb-4be9-a41e-8cb2ea251576)
+![cragClone (2)](https://github.com/zach-gold/superGoodEnough/assets/149079213/ae3fcf7c-6814-4b81-9d00-bfa5ff7e7599)
+
+
 
 
 # **Database Schema**
@@ -78,3 +80,23 @@
 | content           | text      | not null                          |
 | created_at        | datetime  | not null                          |
 | updated_at        | datetime  | not null                          |
+
+## `route_pictures`
+
+| column name   | data type | details                                 |
+|---------------|-----------|-----------------------------------------|
+| id            | integer   | not null, primary key                   |
+| route_id      | integer   | not null, foreign key references routes(id) |
+| picture_url   | text      | not null                                |
+| uploaded_by   | integer   | not null, foreign key references users(id) |
+| created_at    | datetime  | not null                                |
+
+## `ascent_pictures`
+
+| column name   | data type | details                                 |
+|---------------|-----------|-----------------------------------------|
+| id            | integer   | not null, primary key                   |
+| ascent_id     | integer   | not null, foreign key references ascents(id) |
+| picture_url   | text      | not null                                |
+| uploaded_by   | integer   | not null, foreign key references users(id) |
+| created_at    | datetime  | not null                                |
