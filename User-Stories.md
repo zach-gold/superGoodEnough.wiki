@@ -79,10 +79,11 @@
    - So that I can learn more about other climbers.
 
 ### Update User Profile
-    - As a logged in user, I want to edit my profile information.
-    - When I'm on the `/profile/edit` page:
-      - I can update my personal information and climbing stats.
-    - So that I can keep my profile up to date.
+
+   - As a logged in user, I want to edit my profile information.
+   - When I'm on the `/profile/edit` page:
+     - I can update my personal information and climbing stats.
+   - So that I can keep my profile up to date.
 
 ### Delete User Profile
     - As a logged in user, I want to delete my profile.
