@@ -132,7 +132,7 @@
 ### Follow User
 16. **Follow User**
     - As a logged in user, I want to follow other climbers.
-    - When I'm on the `/users/:id` or `/profile` pages:
+    - When I'm on the `/users/:id` page:
       - I can click "Follow" to start following another climber.
     - So that I can stay updated on their activities and progress.
 
