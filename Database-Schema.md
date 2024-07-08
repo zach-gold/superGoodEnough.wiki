@@ -1,5 +1,6 @@
 
-![cragClone (2)](https://github.com/zach-gold/superGoodEnough/assets/149079213/ae3fcf7c-6814-4b81-9d00-bfa5ff7e7599)
+![cragClone (3)](https://github.com/zach-gold/superGoodEnough/assets/149079213/f3922e7c-1dd5-42a5-8049-65318ffe173c)
+
 
 
 
