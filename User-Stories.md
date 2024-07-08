@@ -30,7 +30,7 @@
 ### Delete Route
 4. **Delete Route**
    - As a logged in user, I want to be able to delete a climbing route I have added.
-   - When I'm on the `/manage-routes pages:
+   - When I'm on the `/manage-routes` pages:
      - I can click "Delete" to permanently remove the route.
    - So that I can remove incorrect or obsolete information.
 
