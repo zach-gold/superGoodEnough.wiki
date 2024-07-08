@@ -117,7 +117,7 @@
 
 ### Delete Climbing Area
    - As a logged in user, I want to delete a climbing area I have added.
-   - When I'm on the `/manage-area` page:
+   - When I'm on the `/manage-areas` page:
      - I can click "Delete" to permanently remove the climbing area.
    - So that I can remove incorrect or obsolete information.
 
